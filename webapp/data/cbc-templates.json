@@ -1,0 +1,152 @@
+[
+  {
+    "id": "g3-sci-life-cycles",
+    "grade": "Grade 3",
+    "subject": "Science & Technology",
+    "strand": "Living Things and Their Environment",
+    "subStrand": "Plants",
+    "topic": "Life Cycles of Plants",
+    "subtopic": "Germination and Growth",
+    "status": "published",
+    "learningOutcomes": [
+      "Describe the main stages in a plant life cycle.",
+      "Identify conditions needed for germination.",
+      "Explain how plants support life in the environment."
+    ],
+    "keyInquiryQuestions": [
+      "What stages does a plant go through as it grows?",
+      "What do seeds need to germinate?"
+    ],
+    "coreCompetencies": [
+      "Communication and Collaboration",
+      "Critical Thinking and Problem Solving",
+      "Self-efficacy"
+    ],
+    "values": ["Responsibility", "Respect", "Environmental awareness"],
+    "resources": ["Local plant samples", "Soil", "Small containers", "Chart paper"],
+    "learningActivities": [
+      "Teacher introduces the life cycle using a local plant example (bean, maize).",
+      "Learners observe plants at different stages and discuss in pairs.",
+      "Group activity: arrange life cycle cards in order."
+    ],
+    "assessment": [
+      "Oral questioning on stages and needs of plants.",
+      "Checklist during group activity."
+    ],
+    "extendedActivity": [
+      "Learners plant seeds at home and record changes for one week."
+    ]
+  },
+  {
+    "id": "g3-env-handwashing",
+    "grade": "Grade 3",
+    "subject": "Environmental Activities",
+    "strand": "Community Health",
+    "subStrand": "Personal Hygiene",
+    "topic": "Community Health",
+    "subtopic": "Handwashing",
+    "status": "published",
+    "learningOutcomes": [
+      "Explain why handwashing prevents the spread of germs.",
+      "Demonstrate correct handwashing steps.",
+      "Recite a short handwashing rhyme."
+    ],
+    "keyInquiryQuestions": [
+      "When should we wash our hands?",
+      "How does soap help remove germs?"
+    ],
+    "coreCompetencies": [
+      "Communication and Collaboration",
+      "Critical Thinking and Problem Solving",
+      "Citizenship"
+    ],
+    "values": ["Cleanliness", "Responsibility", "Care for others"],
+    "resources": ["Tippy-tap or jerrican", "Soap", "Water", "Poster of steps"],
+    "learningActivities": [
+      "Teacher demonstrates handwashing using a tippy-tap.",
+      "Learners practice in groups while singing a rhyme.",
+      "Class discussion on daily routines that require handwashing."
+    ],
+    "assessment": [
+      "Observation checklist during practice.",
+      "Quick oral questions."
+    ],
+    "extendedActivity": [
+      "Learners teach the rhyme at home and share a brief reflection."
+    ]
+  },
+  {
+    "id": "g4-math-fractions",
+    "grade": "Grade 4",
+    "subject": "Mathematics",
+    "strand": "Numbers",
+    "subStrand": "Fractions",
+    "topic": "Fractions",
+    "subtopic": "Equivalent Fractions",
+    "status": "published",
+    "learningOutcomes": [
+      "Identify equivalent fractions using visual models.",
+      "Represent equivalent fractions on number lines.",
+      "Solve simple problems involving equivalent fractions."
+    ],
+    "keyInquiryQuestions": [
+      "How can we show that two fractions are equal?",
+      "Where do equivalent fractions appear in real life?"
+    ],
+    "coreCompetencies": [
+      "Critical Thinking and Problem Solving",
+      "Communication and Collaboration",
+      "Digital Literacy"
+    ],
+    "values": ["Integrity", "Perseverance"],
+    "resources": ["Fraction circles", "Paper strips", "Markers", "Number line chart"],
+    "learningActivities": [
+      "Teacher models equivalent fractions using fraction circles.",
+      "Pairs create paper strips to compare fractions.",
+      "Learners solve short word problems in groups."
+    ],
+    "assessment": [
+      "Exit ticket with two equivalent fraction examples.",
+      "Group observation checklist."
+    ],
+    "extendedActivity": [
+      "Learners find examples of equivalent fractions at home (pizza, fruit)."
+    ]
+  },
+  {
+    "id": "g2-eng-story-sequencing",
+    "grade": "Grade 2",
+    "subject": "English Activities",
+    "strand": "Listening and Speaking",
+    "subStrand": "Storytelling",
+    "topic": "Story Sequencing",
+    "subtopic": "Beginning, Middle, End",
+    "status": "published",
+    "learningOutcomes": [
+      "Arrange story events in the correct order.",
+      "Retell a short story using sequence words.",
+      "Identify key characters and setting."
+    ],
+    "keyInquiryQuestions": [
+      "What happens first, next, and last in a story?"
+    ],
+    "coreCompetencies": [
+      "Communication and Collaboration",
+      "Creativity and Imagination"
+    ],
+    "values": ["Respect", "Listening"],
+    "resources": ["Story cards", "Manila paper", "Markers"],
+    "learningActivities": [
+      "Teacher reads a short local story aloud.",
+      "Learners arrange story cards in sequence.",
+      "Pairs retell the story using sequence words."
+    ],
+    "assessment": [
+      "Observation during sequencing.",
+      "Oral retell with prompts."
+    ],
+    "extendedActivity": [
+      "Learners draw three pictures showing beginning, middle, and end."
+    ]
+  }
+]

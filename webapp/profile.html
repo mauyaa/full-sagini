@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sagini - User Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#5d2eae" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">Sagini</div>
+        <nav class="nav">
+          <a class="nav-item" href="index.html"><span class="icon">H</span><span>Home</span></a>
+          <a class="nav-item" href="recents.html"><span class="icon">R</span><span>Recents</span></a>
+          <a class="nav-item" href="library.html"><span class="icon">L</span><span>Library</span></a>
+          <a class="nav-item" href="notifications.html"><span class="icon">N</span><span>Notifications</span></a>
+          <a class="nav-item" href="settings.html"><span class="icon">S</span><span>Settings</span></a>
+          <a class="nav-item role-agent is-hidden" href="agent.html"><span class="icon">G</span><span>Agent</span></a>
+          <a class="nav-item role-admin is-hidden" href="admin.html"><span class="icon">A</span><span>Admin</span></a>
+        </nav>
+        <a class="nav-item active" href="profile.html"><span class="icon">A</span><span>Account</span></a>
+      </aside>
+
+      <main class="content">
+        <h1 class="page-title">User Profile</h1>
+
+        <form class="card" id="profile-form">
+          <div class="card-title">Account Details</div>
+          <div class="row-input">
+            <label class="label" for="profile-name">Full Name</label>
+            <input class="inline-input" id="profile-name" name="profile-name" placeholder="e.g., Chris Otieno" />
+          </div>
+          <div class="row-input">
+            <label class="label" for="profile-email">Email</label>
+            <input class="inline-input" id="profile-email" name="profile-email" placeholder="e.g., chris@example.com" type="email" />
+          </div>
+          <div class="row-input">
+            <span class="label">Change Password</span>
+            <button class="chevron" type="button" aria-label="Change password">></button>
+          </div>
+          <div style="text-align: right; margin-top: 12px;">
+            <button class="primary-button" type="submit">Save</button>
+          </div>
+        </form>
+
+        <form class="card" id="personal-form">
+          <div class="card-title">Personal Details</div>
+          <div class="row-input">
+            <label class="label" for="subjects-taught">Subjects taught</label>
+            <input class="inline-input" id="subjects-taught" name="subjects-taught" placeholder="e.g., English, Science" />
+          </div>
+          <div class="row-input">
+            <label class="label" for="class-size">Average class size</label>
+            <input class="inline-input" id="class-size" name="class-size" placeholder="e.g., 35" type="number" min="1" />
+          </div>
+          <p class="helper-text">
+            Tell me more about you in "My teaching style". This will help Sagini
+            generate results tailored for your needs.
+          </p>
+          <div class="row-input is-multiline">
+            <label class="label" for="teaching-style">My teaching style</label>
+            <textarea class="inline-input" id="teaching-style" name="teaching-style" rows="3" placeholder="e.g., Learner-centered, group work"></textarea>
+          </div>
+          <div style="text-align: right; margin-top: 12px;">
+            <button class="primary-button" type="submit">Save</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>

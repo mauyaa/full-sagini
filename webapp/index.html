@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sagini - Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#5d2eae" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">Sagini</div>
+        <nav class="nav">
+          <a class="nav-item active" href="index.html"><span class="icon">H</span><span>Home</span></a>
+          <a class="nav-item" href="recents.html"><span class="icon">R</span><span>Recents</span></a>
+          <a class="nav-item" href="library.html"><span class="icon">L</span><span>Library</span></a>
+          <a class="nav-item" href="notifications.html"><span class="icon">N</span><span>Notifications</span></a>
+          <a class="nav-item" href="settings.html"><span class="icon">S</span><span>Settings</span></a>
+          <a class="nav-item role-agent is-hidden" href="agent.html"><span class="icon">G</span><span>Agent</span></a>
+          <a class="nav-item role-admin is-hidden" href="admin.html"><span class="icon">A</span><span>Admin</span></a>
+        </nav>
+        <a class="nav-item" href="profile.html"><span class="icon">A</span><span>Account</span></a>
+      </aside>
+
+      <main class="content">
+        <h1 class="page-title" id="welcome-title">Welcome back, Chris</h1>
+        <h2 class="page-subtitle">Create a New Lesson Plan</h2>
+
+        <div class="card auth-card" id="auth-card">
+          <div class="status-row">
+            <div>
+              <div class="card-title">Sync status</div>
+              <p class="helper-text" id="auth-status">Not signed in</p>
+              <span class="status-pill" id="sync-pill">Offline</span>
+            </div>
+            <button class="primary-button" id="auth-action" type="button">Sign in</button>
+          </div>
+        </div>
+
+        <form class="card form-card" id="lesson-form" novalidate>
+          <p class="helper-text">Ready when you are</p>
+          <div class="form-error" id="form-error" role="alert"></div>
+
+          <label class="visually-hidden" for="template">CBC Template</label>
+          <div class="input-wrapper">
+            <input class="input-field" id="template" name="template" placeholder="CBC Template" autocomplete="off" />
+            <button class="input-action" type="button" id="template-toggle" aria-expanded="false" aria-controls="template-dropdown" aria-label="Toggle template list">v</button>
+          </div>
+          <div class="dropdown-panel" id="template-dropdown" aria-hidden="true" role="listbox">
+            <ul id="template-options"></ul>
+          </div>
+
+          <label class="visually-hidden" for="grade">Grade</label>
+          <input class="input-field" id="grade" name="grade" placeholder="Grade" required />
+
+          <label class="visually-hidden" for="subject">Subject</label>
+          <div class="input-wrapper">
+            <input class="input-field" id="subject" name="subject" placeholder="Subject" autocomplete="off" required />
+            <button class="input-action" type="button" id="subject-toggle" aria-expanded="false" aria-controls="subject-dropdown" aria-label="Toggle subject list">v</button>
+          </div>
+
+          <div class="dropdown-panel" id="subject-dropdown" aria-hidden="true" role="listbox">
+            <ul id="subject-options"></ul>
+          </div>
+
+          <label class="visually-hidden" for="topic">Topic</label>
+          <input class="input-field" id="topic" name="topic" placeholder="Topic" required />
+          <label class="visually-hidden" for="subtopic">Sub-topic</label>
+          <input class="input-field" id="subtopic" name="subtopic" placeholder="Sub-topic" required />
+
+          <div style="margin-top: 18px;">
+            <button class="primary-button" type="submit">Generate</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>

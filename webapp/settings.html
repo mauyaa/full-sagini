@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sagini - Settings</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#5d2eae" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">Sagini</div>
+        <nav class="nav">
+          <a class="nav-item" href="index.html"><span class="icon">H</span><span>Home</span></a>
+          <a class="nav-item" href="recents.html"><span class="icon">R</span><span>Recents</span></a>
+          <a class="nav-item" href="library.html"><span class="icon">L</span><span>Library</span></a>
+          <a class="nav-item" href="notifications.html"><span class="icon">N</span><span>Notifications</span></a>
+          <a class="nav-item active" href="settings.html"><span class="icon">S</span><span>Settings</span></a>
+          <a class="nav-item role-agent is-hidden" href="agent.html"><span class="icon">G</span><span>Agent</span></a>
+          <a class="nav-item role-admin is-hidden" href="admin.html"><span class="icon">A</span><span>Admin</span></a>
+        </nav>
+        <a class="nav-item" href="profile.html"><span class="icon">A</span><span>Account</span></a>
+      </aside>
+
+      <main class="content">
+        <h1 class="page-title">Settings</h1>
+        <h2 class="page-subtitle">Personalize your experience</h2>
+
+        <div class="card">
+          <div class="card-title">Sync &amp; Preferences</div>
+          <div class="row-input">
+            <span class="label">Sync status</span>
+            <span class="status-pill" id="sync-status">Offline</span>
+          </div>
+          <div class="row-input">
+            <label class="label" for="api-base">Sync server URL</label>
+            <input class="inline-input" id="api-base" name="api-base" placeholder="http://localhost:3001" />
+          </div>
+          <div class="row-input">
+            <span class="label">Enable offline mode</span>
+            <span class="chevron">✓</span>
+          </div>
+          <div class="row-input">
+            <span class="label">Auto-save lesson drafts</span>
+            <span class="chevron">✓</span>
+          </div>
+          <div class="row-input">
+            <span class="label">Notifications</span>
+            <span class="chevron">✓</span>
+          </div>
+          <div class="form-actions">
+            <button class="primary-button" id="save-settings" type="button">Save settings</button>
+            <button class="secondary-button" id="signout-button" type="button">Sign out</button>
+          </div>
+          <p class="helper-text" id="settings-status"></p>
+        </div>
+
+        <form class="card" id="feedback-form">
+          <div class="card-title">Feedback</div>
+          <p class="helper-text">Help Sagini improve for Kenyan classrooms.</p>
+          <label class="visually-hidden" for="feedback-message">Feedback</label>
+          <textarea class="feedback-textarea" id="feedback-message" name="feedback-message" rows="4" placeholder="Share your experience or suggestions"></textarea>
+          <div class="row-input">
+            <label class="label" for="feedback-rating">Rating (1-5)</label>
+            <input class="inline-input" id="feedback-rating" name="feedback-rating" type="number" min="1" max="5" placeholder="5" />
+          </div>
+          <div class="form-actions">
+            <button class="primary-button" type="submit">Send feedback</button>
+          </div>
+          <p class="helper-text" id="feedback-status"></p>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>

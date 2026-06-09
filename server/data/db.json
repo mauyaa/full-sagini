@@ -1,0 +1,534 @@
+{
+  "users": [],
+  "sessions": [],
+  "plans": [],
+  "analytics": [
+    {
+      "id": "c2ee49db-bc82-4b21-b055-2efbc6506d8e",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/index.html"
+      },
+      "timestamp": "2026-01-26T05:14:46.820Z"
+    },
+    {
+      "id": "1c715292-5fe1-4b48-a6a2-914c4e2cd1fd",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/agent.html"
+      },
+      "timestamp": "2026-01-26T05:15:00.376Z"
+    },
+    {
+      "id": "9fc716fa-b5ab-47f3-9e65-fe48c064ab04",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/admin.html"
+      },
+      "timestamp": "2026-01-26T05:15:09.488Z"
+    },
+    {
+      "id": "a101860e-2dca-49b6-a326-495f2dbf4adc",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/library.html"
+      },
+      "timestamp": "2026-01-26T05:15:16.135Z"
+    },
+    {
+      "id": "a8630a6a-5682-45f0-b380-d63e280d89ff",
+      "userId": null,
+      "name": "library_view",
+      "data": {},
+      "timestamp": "2026-01-26T05:15:16.136Z"
+    },
+    {
+      "id": "f06bc4be-20d3-4ba9-bdf8-4f49a9188666",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/recents.html"
+      },
+      "timestamp": "2026-01-26T05:15:35.483Z"
+    },
+    {
+      "id": "b4af82e4-4eec-4930-b6d7-a6c00746a582",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/index.html"
+      },
+      "timestamp": "2026-01-26T05:15:36.340Z"
+    },
+    {
+      "id": "27ceb490-ef2f-4c2c-adc1-ce5d814001d4",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/library.html"
+      },
+      "timestamp": "2026-01-26T05:15:38.879Z"
+    },
+    {
+      "id": "e39a7c17-0555-4b4b-8fb9-6ee63ab86a35",
+      "userId": null,
+      "name": "library_view",
+      "data": {},
+      "timestamp": "2026-01-26T05:15:38.880Z"
+    },
+    {
+      "id": "e95d829f-5b5c-4d39-8bf0-9cc98a030af1",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/notifications.html"
+      },
+      "timestamp": "2026-01-26T05:15:40.213Z"
+    },
+    {
+      "id": "f1621192-c673-453a-9c7b-3f49ba195264",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/settings.html"
+      },
+      "timestamp": "2026-01-26T05:15:41.566Z"
+    },
+    {
+      "id": "a3e3ddef-34f0-4ae7-bdc6-409b734a8438",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/agent.html"
+      },
+      "timestamp": "2026-01-26T05:15:43.009Z"
+    },
+    {
+      "id": "c01e72e4-7dd8-49ea-a851-4454d0e94ab1",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/admin.html"
+      },
+      "timestamp": "2026-01-26T05:15:47.730Z"
+    },
+    {
+      "id": "2c7eaffd-b05c-4301-abe8-2d77075c7d4e",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/agent.html"
+      },
+      "timestamp": "2026-01-26T05:15:50.425Z"
+    },
+    {
+      "id": "dbdba833-b1a7-462b-8493-44af6a7e1cc8",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/settings.html"
+      },
+      "timestamp": "2026-01-26T05:15:51.200Z"
+    },
+    {
+      "id": "be8fda84-4909-43ad-bc12-569494478d4b",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/notifications.html"
+      },
+      "timestamp": "2026-01-26T05:15:51.810Z"
+    },
+    {
+      "id": "703c33b7-127b-4800-b3b1-877d340579bd",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/library.html"
+      },
+      "timestamp": "2026-01-26T05:15:52.741Z"
+    },
+    {
+      "id": "4888fd2d-5604-4b56-ba59-3485f600b823",
+      "userId": null,
+      "name": "library_view",
+      "data": {},
+      "timestamp": "2026-01-26T05:15:52.742Z"
+    },
+    {
+      "id": "3578d048-8433-4551-8727-5ad9f58ee92c",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/recents.html"
+      },
+      "timestamp": "2026-01-26T05:15:55.803Z"
+    },
+    {
+      "id": "58c464d6-0bbc-4dcd-aeb9-c7791e20d9a9",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/admin.html"
+      },
+      "timestamp": "2026-01-26T05:15:57.752Z"
+    },
+    {
+      "id": "06a6ab18-4c5d-43fb-b050-ba544cc30292",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/index.html"
+      },
+      "timestamp": "2026-01-26T05:17:12.453Z"
+    },
+    {
+      "id": "e3b8fdf7-6fb8-4f52-966c-b84598451d2a",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/recents.html"
+      },
+      "timestamp": "2026-01-26T05:17:13.948Z"
+    },
+    {
+      "id": "0be4ba29-0bce-4451-8078-415c38b1fd67",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/library.html"
+      },
+      "timestamp": "2026-01-26T05:17:14.690Z"
+    },
+    {
+      "id": "89a8de3b-ac7a-4f26-bcee-2aca958ca193",
+      "userId": null,
+      "name": "library_view",
+      "data": {},
+      "timestamp": "2026-01-26T05:17:14.690Z"
+    },
+    {
+      "id": "72bb5a1c-334b-4e84-85bd-0c852797dfce",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/notifications.html"
+      },
+      "timestamp": "2026-01-26T05:17:28.925Z"
+    },
+    {
+      "id": "6f410578-2553-430b-a07f-95bc30ed7114",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/notifications.html"
+      },
+      "timestamp": "2026-01-26T05:17:30.400Z"
+    },
+    {
+      "id": "540212a3-6164-4b61-9174-f6f7771319a7",
+      "userId": null,
+      "name": "page_view",
+      "data": {
+        "page": "/index.html"
+      },
+      "timestamp": "2026-01-26T10:14:16.601Z"
+    }
+  ],
+  "feedback": [],
+  "templates": [
+    {
+      "id": "g3-sci-life-cycles",
+      "grade": "Grade 3",
+      "subject": "Science & Technology",
+      "strand": "Living Things and Their Environment",
+      "subStrand": "Plants",
+      "topic": "Life Cycles of Plants",
+      "subtopic": "Germination and Growth",
+      "status": "published",
+      "learningOutcomes": [
+        "Describe the main stages in a plant life cycle.",
+        "Identify conditions needed for germination.",
+        "Explain how plants support life in the environment."
+      ],
+      "keyInquiryQuestions": [
+        "What stages does a plant go through as it grows?",
+        "What do seeds need to germinate?"
+      ],
+      "coreCompetencies": [
+        "Communication and Collaboration",
+        "Critical Thinking and Problem Solving",
+        "Self-efficacy"
+      ],
+      "values": [
+        "Responsibility",
+        "Respect",
+        "Environmental awareness"
+      ],
+      "resources": [
+        "Local plant samples",
+        "Soil",
+        "Small containers",
+        "Chart paper"
+      ],
+      "learningActivities": [
+        "Teacher introduces the life cycle using a local plant example (bean, maize).",
+        "Learners observe plants at different stages and discuss in pairs.",
+        "Group activity: arrange life cycle cards in order."
+      ],
+      "assessment": [
+        "Oral questioning on stages and needs of plants.",
+        "Checklist during group activity."
+      ],
+      "extendedActivity": [
+        "Learners plant seeds at home and record changes for one week."
+      ],
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    },
+    {
+      "id": "g3-env-handwashing",
+      "grade": "Grade 3",
+      "subject": "Environmental Activities",
+      "strand": "Community Health",
+      "subStrand": "Personal Hygiene",
+      "topic": "Community Health",
+      "subtopic": "Handwashing",
+      "status": "published",
+      "learningOutcomes": [
+        "Explain why handwashing prevents the spread of germs.",
+        "Demonstrate correct handwashing steps.",
+        "Recite a short handwashing rhyme."
+      ],
+      "keyInquiryQuestions": [
+        "When should we wash our hands?",
+        "How does soap help remove germs?"
+      ],
+      "coreCompetencies": [
+        "Communication and Collaboration",
+        "Critical Thinking and Problem Solving",
+        "Citizenship"
+      ],
+      "values": [
+        "Cleanliness",
+        "Responsibility",
+        "Care for others"
+      ],
+      "resources": [
+        "Tippy-tap or jerrican",
+        "Soap",
+        "Water",
+        "Poster of steps"
+      ],
+      "learningActivities": [
+        "Teacher demonstrates handwashing using a tippy-tap.",
+        "Learners practice in groups while singing a rhyme.",
+        "Class discussion on daily routines that require handwashing."
+      ],
+      "assessment": [
+        "Observation checklist during practice.",
+        "Quick oral questions."
+      ],
+      "extendedActivity": [
+        "Learners teach the rhyme at home and share a brief reflection."
+      ],
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    },
+    {
+      "id": "g4-math-fractions",
+      "grade": "Grade 4",
+      "subject": "Mathematics",
+      "strand": "Numbers",
+      "subStrand": "Fractions",
+      "topic": "Fractions",
+      "subtopic": "Equivalent Fractions",
+      "status": "published",
+      "learningOutcomes": [
+        "Identify equivalent fractions using visual models.",
+        "Represent equivalent fractions on number lines.",
+        "Solve simple problems involving equivalent fractions."
+      ],
+      "keyInquiryQuestions": [
+        "How can we show that two fractions are equal?",
+        "Where do equivalent fractions appear in real life?"
+      ],
+      "coreCompetencies": [
+        "Critical Thinking and Problem Solving",
+        "Communication and Collaboration",
+        "Digital Literacy"
+      ],
+      "values": [
+        "Integrity",
+        "Perseverance"
+      ],
+      "resources": [
+        "Fraction circles",
+        "Paper strips",
+        "Markers",
+        "Number line chart"
+      ],
+      "learningActivities": [
+        "Teacher models equivalent fractions using fraction circles.",
+        "Pairs create paper strips to compare fractions.",
+        "Learners solve short word problems in groups."
+      ],
+      "assessment": [
+        "Exit ticket with two equivalent fraction examples.",
+        "Group observation checklist."
+      ],
+      "extendedActivity": [
+        "Learners find examples of equivalent fractions at home (pizza, fruit)."
+      ],
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    },
+    {
+      "id": "g2-eng-story-sequencing",
+      "grade": "Grade 2",
+      "subject": "English Activities",
+      "strand": "Listening and Speaking",
+      "subStrand": "Storytelling",
+      "topic": "Story Sequencing",
+      "subtopic": "Beginning, Middle, End",
+      "status": "published",
+      "learningOutcomes": [
+        "Arrange story events in the correct order.",
+        "Retell a short story using sequence words.",
+        "Identify key characters and setting."
+      ],
+      "keyInquiryQuestions": [
+        "What happens first, next, and last in a story?"
+      ],
+      "coreCompetencies": [
+        "Communication and Collaboration",
+        "Creativity and Imagination"
+      ],
+      "values": [
+        "Respect",
+        "Listening"
+      ],
+      "resources": [
+        "Story cards",
+        "Manila paper",
+        "Markers"
+      ],
+      "learningActivities": [
+        "Teacher reads a short local story aloud.",
+        "Learners arrange story cards in sequence.",
+        "Pairs retell the story using sequence words."
+      ],
+      "assessment": [
+        "Observation during sequencing.",
+        "Oral retell with prompts."
+      ],
+      "extendedActivity": [
+        "Learners draw three pictures showing beginning, middle, and end."
+      ],
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    }
+  ],
+  "library": [
+    {
+      "id": "lib-health-handwashing",
+      "title": "Handwashing in Schools: Practical Guide",
+      "summary": "A short guide for teachers on setting up handwashing stations using locally available materials and reinforcing hygiene routines.",
+      "subject": "Environmental Activities",
+      "grade": "Grade 3",
+      "type": "Teaching guide",
+      "url": "https://www.unicef.org/wash/schools",
+      "tags": [
+        "hygiene",
+        "health",
+        "tippy-tap"
+      ],
+      "citations": [
+        "UNICEF WASH in Schools resource portal"
+      ],
+      "status": "published",
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    },
+    {
+      "id": "lib-plants-life-cycle",
+      "title": "Plant Life Cycle Observation Notes",
+      "summary": "Observation prompts and drawings for learners to explore the stages of plant growth using beans or maize.",
+      "subject": "Science & Technology",
+      "grade": "Grade 3",
+      "type": "Worksheet",
+      "url": "https://education.nationalgeographic.org/resource/plant-life-cycle",
+      "tags": [
+        "plants",
+        "science",
+        "life cycle"
+      ],
+      "citations": [
+        "National Geographic Education: Plant Life Cycle"
+      ],
+      "status": "published",
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    },
+    {
+      "id": "lib-fractions-equivalent",
+      "title": "Equivalent Fractions Visuals",
+      "summary": "Printable fraction strips and examples to help learners see equivalence using local food portions.",
+      "subject": "Mathematics",
+      "grade": "Grade 4",
+      "type": "Visual aid",
+      "url": "https://www.khanacademy.org/math/arithmetic/fraction-arithmetic",
+      "tags": [
+        "fractions",
+        "visuals",
+        "math"
+      ],
+      "citations": [
+        "Khan Academy fraction resources"
+      ],
+      "status": "published",
+      "createdBy": "seed",
+      "createdAt": "2026-01-26T05:14:46.807Z",
+      "updatedAt": "2026-01-26T05:14:46.807Z",
+      "version": 1,
+      "reviews": [],
+      "history": [],
+      "updatedBy": "seed"
+    }
+  ],
+  "audit": []
+}

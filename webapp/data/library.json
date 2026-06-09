@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lib-health-handwashing",
+    "title": "Handwashing in Schools: Practical Guide",
+    "summary": "A short guide for teachers on setting up handwashing stations using locally available materials and reinforcing hygiene routines.",
+    "subject": "Environmental Activities",
+    "grade": "Grade 3",
+    "type": "Teaching guide",
+    "url": "https://www.unicef.org/wash/schools",
+    "tags": ["hygiene", "health", "tippy-tap"],
+    "citations": ["UNICEF WASH in Schools resource portal"],
+    "status": "published"
+  },
+  {
+    "id": "lib-plants-life-cycle",
+    "title": "Plant Life Cycle Observation Notes",
+    "summary": "Observation prompts and drawings for learners to explore the stages of plant growth using beans or maize.",
+    "subject": "Science & Technology",
+    "grade": "Grade 3",
+    "type": "Worksheet",
+    "url": "https://education.nationalgeographic.org/resource/plant-life-cycle",
+    "tags": ["plants", "science", "life cycle"],
+    "citations": ["National Geographic Education: Plant Life Cycle"],
+    "status": "published"
+  },
+  {
+    "id": "lib-fractions-equivalent",
+    "title": "Equivalent Fractions Visuals",
+    "summary": "Printable fraction strips and examples to help learners see equivalence using local food portions.",
+    "subject": "Mathematics",
+    "grade": "Grade 4",
+    "type": "Visual aid",
+    "url": "https://www.khanacademy.org/math/arithmetic/fraction-arithmetic",
+    "tags": ["fractions", "visuals", "math"],
+    "citations": ["Khan Academy fraction resources"],
+    "status": "published"
+  }
+]

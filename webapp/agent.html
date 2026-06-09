@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sagini - Agent Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#5d2eae" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">Sagini</div>
+        <nav class="nav">
+          <a class="nav-item" href="index.html"><span class="icon">H</span><span>Home</span></a>
+          <a class="nav-item" href="recents.html"><span class="icon">R</span><span>Recents</span></a>
+          <a class="nav-item" href="library.html"><span class="icon">L</span><span>Library</span></a>
+          <a class="nav-item" href="notifications.html"><span class="icon">N</span><span>Notifications</span></a>
+          <a class="nav-item" href="settings.html"><span class="icon">S</span><span>Settings</span></a>
+          <a class="nav-item role-agent active" href="agent.html"><span class="icon">G</span><span>Agent</span></a>
+          <a class="nav-item role-admin is-hidden" href="admin.html"><span class="icon">A</span><span>Admin</span></a>
+        </nav>
+        <a class="nav-item" href="profile.html"><span class="icon">P</span><span>Account</span></a>
+      </aside>
+
+      <main class="content">
+        <h1 class="page-title">Agent Studio</h1>
+        <h2 class="page-subtitle">Create and refine CBC content</h2>
+
+        <p class="helper-text" id="agent-access-note"></p>
+
+        <div class="card">
+          <div class="card-title">Create or Update a Template</div>
+          <div class="template-tools">
+            <input class="input-field" id="agent-template-search" placeholder="Search templates" />
+            <select class="input-field" id="agent-template-filter">
+              <option value="all">All statuses</option>
+              <option value="draft">Draft</option>
+              <option value="pending">Pending</option>
+              <option value="published">Published</option>
+            </select>
+          </div>
+
+          <form id="agent-template-form" class="template-form">
+            <input type="hidden" data-field="id" />
+            <div class="template-grid">
+              <input class="input-field" data-field="grade" placeholder="Grade" required />
+              <input class="input-field" data-field="subject" placeholder="Subject" required />
+              <input class="input-field" data-field="strand" placeholder="Strand" />
+              <input class="input-field" data-field="subStrand" placeholder="Sub-strand" />
+              <input class="input-field" data-field="topic" placeholder="Topic" required />
+              <input class="input-field" data-field="subtopic" placeholder="Sub-topic" />
+              <select class="input-field" data-field="status">
+                <option value="draft">Draft</option>
+                <option value="pending">Pending</option>
+              </select>
+            </div>
+
+            <div class="template-grid">
+              <textarea class="feedback-textarea" data-field="learningOutcomes" data-type="list" rows="3" placeholder="Learning outcomes (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="keyInquiryQuestions" data-type="list" rows="3" placeholder="Key inquiry questions (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="coreCompetencies" data-type="list" rows="3" placeholder="Core competencies (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="values" data-type="list" rows="3" placeholder="Values (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="resources" data-type="list" rows="3" placeholder="Resources (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="learningActivities" data-type="list" rows="3" placeholder="Learning activities (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="assessment" data-type="list" rows="3" placeholder="Assessment strategies (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="extendedActivity" data-type="list" rows="3" placeholder="Extended activities (one per line)"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-button" type="submit">Save template</button>
+              <button class="secondary-button" id="agent-template-clear" type="button">Clear form</button>
+            </div>
+            <p class="helper-text" id="agent-template-status"></p>
+          </form>
+
+          <div class="template-list" id="agent-template-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Library Contributions</div>
+          <div class="template-tools">
+            <input class="input-field" id="agent-library-search" placeholder="Search your library items" />
+            <select class="input-field" id="agent-library-filter">
+              <option value="all">All types</option>
+              <option value="Teaching guide">Teaching guide</option>
+              <option value="Worksheet">Worksheet</option>
+              <option value="Visual aid">Visual aid</option>
+            </select>
+          </div>
+
+          <form id="agent-library-form" class="template-form">
+            <input type="hidden" data-field="id" />
+            <div class="template-grid">
+              <input class="input-field" data-field="title" placeholder="Title" required />
+              <input class="input-field" data-field="subject" placeholder="Subject" required />
+              <input class="input-field" data-field="grade" placeholder="Grade" />
+              <input class="input-field" data-field="type" placeholder="Type (e.g., Teaching guide)" />
+              <input class="input-field" data-field="url" placeholder="Source URL" />
+              <select class="input-field" data-field="status">
+                <option value="draft">Draft</option>
+                <option value="pending">Pending</option>
+              </select>
+            </div>
+
+            <div class="template-grid">
+              <textarea class="feedback-textarea" data-field="summary" rows="3" placeholder="Summary"></textarea>
+              <textarea class="feedback-textarea" data-field="tags" data-type="list" rows="3" placeholder="Tags (one per line)"></textarea>
+              <textarea class="feedback-textarea" data-field="citations" data-type="list" rows="3" placeholder="Citations (one per line)"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-button" type="submit">Save item</button>
+              <button class="secondary-button" id="agent-library-clear" type="button">Clear form</button>
+            </div>
+            <p class="helper-text" id="agent-library-status"></p>
+          </form>
+
+          <div class="template-list" id="agent-library-list"></div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
